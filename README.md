@@ -293,3 +293,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 
 [![GitHub stars](https://img.shields.io/github/stars/alknbugra/BaslerCamera?style=social)](https://github.com/alknbugra/BaslerCamera/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/alknbugra/BaslerCamera?style=social)](https://github.com/alknbugra/BaslerCamera/network/members)
+
+Tested by ismailoze
